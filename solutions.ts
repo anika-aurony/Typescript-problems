@@ -100,5 +100,3 @@ const validateAgeAsync = (age: number): Promise<string> => {
 const pluckValues =<T, K extends keyof T>(items: T[], key: K): T[K][] => {
     return items.map((item)=>item[key]);
 }
-
-
